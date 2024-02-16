@@ -1,1 +1,1 @@
-![CMPUT 301 Project](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/b84aaf3f-dc5a-4402-8e00-5ecfb59c1e86)
+![CMPUT 301 Project](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/2db95ec8-2997-4465-9c1a-2c88a46c672f)
