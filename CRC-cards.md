@@ -1,3 +1,10 @@
 [CRC Cards.pdf](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/files/14304596/CRC.Cards.pdf)
 ![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/fd65fc51-752f-4b4d-aa58-875630cb976a)
-
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/ec82b0e6-1f7c-496f-bb2b-13cf00513e90)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/737c5481-09d1-4729-8bfc-3bac6a837c3a)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/af119051-ff66-4720-a653-c5fa9c33d570)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/387db69a-cdaf-4181-bbb9-25a94e53e205)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/9d0c540a-01f5-4e86-87ab-4354a8434cdc)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/3e67fa8e-33aa-417a-a343-57230aa5af3d)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/da8d0a1e-fad0-4d84-90ee-259f3315f8bb)
+![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/cf9594cb-ff2a-4093-b7de-0aa9cf025bab)
