@@ -1,4 +1,3 @@
-[CRC Cards.pdf](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/files/14304596/CRC.Cards.pdf)
 ![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/fd65fc51-752f-4b4d-aa58-875630cb976a)
 ![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/ec82b0e6-1f7c-496f-bb2b-13cf00513e90)
 ![image](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/737c5481-09d1-4729-8bfc-3bac6a837c3a)
