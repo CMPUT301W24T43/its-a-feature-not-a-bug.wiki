@@ -5,4 +5,5 @@ Meeting notes:
 
 Accomplished tasks:
  - Anu: Worked on attendee tracking information and milestones alerts
-- Tanveer: Started working on the user stories dealing with the admin browsing the events, images, and profiles.
+- Tanveer: Started working on the user stories dealing with functionalities of the admin browsing the events, images, and profiles.
+- Jingyang: Made classes.
