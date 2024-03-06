@@ -8,5 +8,5 @@ US 01.05.01 As an organizer, I want to track real-time attendance and receive al
 * Tanveer: Created and shared the database with other group members. Continued working on the user stories dealing with functionalities of the admin browsing the events, images, and profiles.
 * Jingyang: 
 * Brayden: Made the MainActivity the startup screen and working on the events page, waiting on Firebase and AddEvent to test it
-* Karan: Worked on methods of Organization.java (US01.01.01, US01.01.02, US01.02.01)
+* Karan: Worked on US01.01.01, US01.01.02, and US01.02.01
 * Viet: got qr code scanner functional, and trying to do the 01.01.02 also do the qr generator
