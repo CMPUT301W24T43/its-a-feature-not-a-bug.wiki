@@ -1,3 +1,3 @@
-Meeting Discussion:
+Meeting Notes:
 
 Accomplished Tasks:
