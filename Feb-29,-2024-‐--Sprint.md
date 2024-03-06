@@ -8,3 +8,4 @@ Accomplished tasks:
 - Tanveer: Worked on the user stories dealing with functionalities of the admin browsing the events, images, and profiles.
 - Jingyang: Made classes.
 - Brayden: Worked on US02.08.01; creating an event browsing page.
+- Viet: made the qr code scanner, working on the 2 other qr code related task
