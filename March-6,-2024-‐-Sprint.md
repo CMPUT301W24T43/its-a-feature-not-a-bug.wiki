@@ -5,6 +5,6 @@ Accomplished tasks:
 Anu:
 Tanveer: Created and shared the database with other group members. Continued working on the user stories dealing with functionalities of the admin browsing the events, images, and profiles.
 Jingyang: 
-Brayden:
+Brayden: Made the MainActivity the startup screen and working on the events page, waiting on Firebase and AddEvent to test it
 Karan:
 Viet: 
