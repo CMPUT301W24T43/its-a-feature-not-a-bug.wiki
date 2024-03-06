@@ -1,5 +1,6 @@
 Meeting notes:
-Discussed what collections need to be included in the database. All members updated each other about the progress on their respective user stories. 
+- Discussed what collections need to be included in the database. 
+- All members updated each other about the progress on their respective user stories. 
 
 Accomplished tasks:
 - Anu:
