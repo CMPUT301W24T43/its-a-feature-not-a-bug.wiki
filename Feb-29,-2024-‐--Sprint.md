@@ -9,4 +9,4 @@ Accomplished tasks:
 - Jingyang: Made classes.
 - Brayden: Worked on US02.08.01; creating an event browsing page.
 - Viet: made the qr code scanner, working on the 2 other qr code related task
-- Karan: 
+- Karan: Created Organization.java and some of its methods 
