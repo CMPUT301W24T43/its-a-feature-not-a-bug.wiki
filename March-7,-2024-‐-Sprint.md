@@ -1,8 +1,11 @@
 Meeting Notes:
+- Met in the lab section and discussed the progress that we had made. 
+- Discussed the errors that members were facing and tried to help each other out. 
+- Talked about how to move forward with the project - whether or not we should switch the user stories that we are working on.
 
 Accomplished Tasks:
 * Anu: 
-* Tanveer: 
+* Tanveer: Finished implementing **US 04.01.01 As an administrator**, I want to be able to remove events and **US 04.04.01 As an administrator, I want to be able to browse events.**
 * Jingyang: 
 * Brayden: 
 * Karan: 
