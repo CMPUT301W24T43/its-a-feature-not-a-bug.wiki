@@ -7,7 +7,7 @@ Meeting Notes:
 Accomplished Tasks:
 - Anu: Implemented US 1.11.01 and 4.01.01, finished significant work on US 1.10.01.
 - Tanveer: Finished implementing **US 04.05.01** As an administrator, I want to be able to browse profiles and **US 04.02.01** As an administrator, I want to be able to remove profiles.
-- Jingyang: 
+- Jingyang: Added unit testing.
 - Brayden: Added unit testing for Event class and created UML diagram.
 - Karan: 
 - Viet: 
