@@ -5,7 +5,7 @@ Meeting notes:
 
 Accomplished tasks:
 - Anu: Worked on attendee tracking information and milestones alerts
-- Tanveer: Created the main page for the admin view which included the 3 buttons; Events, Profiles, Images.
+- Tanveer: Created the main page for the admin view.
 - Jingyang: Made classes.
 - Brayden: Worked on US02.08.01; creating an event browsing page.
 - Viet: made the qr code scanner, working on the 2 other qr code related task
