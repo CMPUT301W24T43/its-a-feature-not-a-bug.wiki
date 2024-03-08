@@ -1,6 +1,4 @@
 Meeting Notes:
-- 
-- 
 
 Accomplished Tasks:
 * Anu: 
