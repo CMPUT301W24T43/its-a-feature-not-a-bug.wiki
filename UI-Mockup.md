@@ -1,4 +1,6 @@
-Full UI Mockup WE DID NOT CHANGE ANYTHING
+Nothing was changed from previous part.
+
+Full UI Mockup 
 ![CMPUT 301 Project](https://github.com/CMPUT301W24T43/its-a-feature-not-a-bug/assets/144854312/2db95ec8-2997-4465-9c1a-2c88a46c672f)
 
 A user enters the app
