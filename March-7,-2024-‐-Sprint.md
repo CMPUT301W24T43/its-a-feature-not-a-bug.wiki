@@ -7,6 +7,6 @@ Accomplished Tasks:
 * Anu: 
 * Tanveer: Finished implementing **US 04.01.01** As an administrator, I want to be able to remove events and **US 04.04.01** As an administrator, I want to be able to browse events.
 * Jingyang: 
-* Brayden: 
+* Brayden: Finished implementing remote image functionality, US01.04.01.
 * Karan: 
 * Viet: 
