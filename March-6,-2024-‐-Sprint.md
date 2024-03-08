@@ -1,5 +1,6 @@
 Meeting notes:
-Discussed what collections need to be included in the database. All members updated each other about the progress on their respective user stories. 
+- Discussed what collections need to be included in the database. 
+- All members updated each other about the progress on their respective user stories. 
 
 Accomplished tasks:
 * Anu: will work on these user stories US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.
