@@ -9,5 +9,5 @@ Accomplished Tasks:
 - Tanveer: Finished implementing **US 04.05.01** As an administrator, I want to be able to browse profiles and **US 04.02.01** As an administrator, I want to be able to remove profiles.
 - Jingyang: Added unit testing.
 - Brayden: Added unit testing for Event class and created UML diagram.
-- Karan: 
+- Karan: Finished QRCodeGenerator.java and it's Javadocs. Made CRC Cards for all classes. 
 - Viet: 
