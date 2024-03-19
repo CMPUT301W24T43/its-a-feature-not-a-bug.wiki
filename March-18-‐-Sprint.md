@@ -1,0 +1,1 @@
+Anu - plans to look at unique device identifiers to do the US about looking at "my" checked-in and signed up for events
