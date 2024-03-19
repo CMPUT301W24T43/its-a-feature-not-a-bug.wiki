@@ -1,5 +1,5 @@
 - Anu:
-- Tanveer:
+- Tanveer: Working on completing all the admin US, as well as making adjustments to the UI.
 - Jingyang:
 - Brayden:
 - Karan:
