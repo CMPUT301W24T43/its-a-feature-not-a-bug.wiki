@@ -2,5 +2,5 @@
 - Tanveer: Working on completing all the Admin US, as well as making adjustments to the UI.
 - Jingyang:
 - Brayden: Working on push notifications and auto-generated profile pictures.
-- Karan: Now able to generate QR Code. Added button to toggle visibility of QR code. QR code shows up on firebase. Working on implementation of US 01.07.01 (QR code that links to the event description and event poster) and US 01.01.01 (generate a unique QR code for attendee check-ins.). 
+- Karan: Now able to generate QR Code. Added button to toggle visibility of QR code. QR code shows up on firebase.  
 - Viet:
