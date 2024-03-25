@@ -3,7 +3,7 @@
                  - button to go to to checked-in events activity and a switch to go to back to activity listing general events
              - adjust database so that each time you signup +/ check-in for an event, the unique ID is saved as well
              - ensure that unique id is properly stored and fetched
-- Tanveer:
+- Tanveer: Continuing to work on completing the Admin user stories and adjusting the UI as progress is made.
 - Jingyang:
 - Brayden:
 - Karan: Working on QR code that links to the event description and event poster, and QR code for attendee check-ins. Also working on implementation of reusing existing QR code.
