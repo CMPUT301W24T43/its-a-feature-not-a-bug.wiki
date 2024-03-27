@@ -1,6 +1,6 @@
 - Anu:
 - Tanveer: 
-- Jingyang:
+- Jingyang: show events signed up for 
 - Brayden:
 - Karan:
 - Viet:
