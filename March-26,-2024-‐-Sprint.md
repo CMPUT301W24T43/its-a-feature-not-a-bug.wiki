@@ -1,4 +1,4 @@
-- Anu:
+- Anu: Updated structure of event and user class, as well how it is stored in the database
 - Tanveer: 
 - Jingyang: show events signed up for 
 - Brayden:
