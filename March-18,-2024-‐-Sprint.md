@@ -1,6 +1,6 @@
 - Anu: plans to look at unique device identifiers to do the US about looking at "my" checked-in and signed up for events
 - Tanveer: Working on completing all the Admin US, as well as making adjustments to the UI.
-- Jingyang:
+- Jingyang: 
 - Brayden: Working on push notifications and auto-generated profile pictures.
 - Karan: Now able to generate QR Code. Added button to toggle visibility of QR code. QR code shows up on firebase.  
 - Viet:
