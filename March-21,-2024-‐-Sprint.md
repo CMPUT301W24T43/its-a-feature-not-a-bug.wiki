@@ -4,7 +4,7 @@
              - adjust database so that each time you signup +/ check-in for an event, the unique ID is saved as well
              - ensure that unique id is properly stored and fetched
 - Tanveer: Continuing to work on completing the Admin user stories and adjusting the UI as progress is made.
-- Jingyang:
+- Jingyang: profile linking from updating profile to viewing profile
 - Brayden:
 - Karan: Working on QR code that links to the event description and event poster, and QR code for attendee check-ins. Also working on implementation of reusing existing QR code.
 - Viet
