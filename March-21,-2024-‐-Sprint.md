@@ -6,3 +6,5 @@
 - Tanveer: Continuing to work on completing the Admin user stories and adjusting the UI as progress is made.
 - Jingyang: profile linking from updating profile to viewing profile
 - Brayden: Working on QR code that links to the event description and event poster, and QR code for attendee check-ins.
+- Karan: N/A
+- Viet: N/A
