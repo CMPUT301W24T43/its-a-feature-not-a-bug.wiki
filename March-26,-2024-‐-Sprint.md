@@ -1,6 +1,6 @@
 - Anu: Updated structure of event and user class, as well how it is stored in the database - As well as the ability for users to sign up with their names 
-- Tanveer: 
-- Jingyang: show events signed up for 
+- Tanveer: Finished implementing all admin related User Stories.
+- Jingyang: Show events signed up for.
 - Brayden: Did a bunch of refactoring and cleaning up some user stories. Will start working on some testing.
-- Karan:
-- Viet:
+- Karan: N/A
+- Viet: N/A
