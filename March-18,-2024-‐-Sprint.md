@@ -3,4 +3,4 @@
 - Jingyang: 
 - Brayden: Working on push notifications and auto-generated profile pictures.
 - Karan: Now able to generate QR Code. Added button to toggle visibility of QR code. QR code shows up on firebase.  
-- Viet:
+- Viet: N/A
