@@ -9,4 +9,4 @@ Accomplished Tasks:
 * Jingyang: 
 * Brayden: Finished implementing remote image functionality, US01.04.01.
 * Karan: Worked on user stories for organizers (US 01.01.01 and 01.07.01), and worked on QRCodeGenerator.java
-* Viet: 
+* Viet: N/A
