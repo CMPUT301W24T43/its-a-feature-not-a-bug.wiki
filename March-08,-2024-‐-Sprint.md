@@ -10,4 +10,4 @@ Accomplished Tasks:
 - Jingyang: Added unit testing.
 - Brayden: Added unit testing for Event class and created UML diagram.
 - Karan: Finished QRCodeGenerator.java and it's Javadocs. Made CRC Cards for all classes. 
-- Viet: 
+- Viet: N/A
