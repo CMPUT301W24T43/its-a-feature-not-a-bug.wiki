@@ -5,6 +5,4 @@
              - ensure that unique id is properly stored and fetched
 - Tanveer: Continuing to work on completing the Admin user stories and adjusting the UI as progress is made.
 - Jingyang: profile linking from updating profile to viewing profile
-- Brayden:
-- Karan: Working on QR code that links to the event description and event poster, and QR code for attendee check-ins. Also working on implementation of reusing existing QR code.
-- Viet
+- Brayden: Working on QR code that links to the event description and event poster, and QR code for attendee check-ins.
